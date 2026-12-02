@@ -1,0 +1,20 @@
+{
+  "compilerOptions": {
+    "target": "ES2024", // Sets the JavaScript language version for emitted output
+    "module": "Node16", // Specifies the module system for tsc emitted JS
+    "moduleResolution": "Node16", // how tsc/typescript resolve imports and resolved to files at type-checking time.
+    "types": ["node"],
+    "strict": true,
+    "exactOptionalPropertyTypes": true,
+    "noUncheckedIndexedAccess": true,
+    "noFallthroughCasesInSwitch": true,
+    "forceConsistentCasingInFileNames": true,
+    "verbatimModuleSyntax": true,
+    "declaration": true, // Generates .d.ts type declaration files during build output
+    "declarationMap": true, // Generates .d.ts.map source maps alongside .d.ts files during build output
+    "sourceMap": true, // Generates .js.map source maps during build output
+    "skipLibCheck": true // Don't check the type files inside node_modules (the third-party libraries you installed).
+  },
+  "include": ["src", "tests"],
+  "exclude": ["node_modules", "dist"]
+}
